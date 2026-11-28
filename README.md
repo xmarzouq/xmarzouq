@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:121212,100:065F46&height=170&section=header&text=M%E1%B4%80%CA%80%E1%B4%A2%E1%B4%8F%E1%B4%9C%CF%92&fontSize=62&fontColor=A7F3D0&animation=fadeIn" alt="Mᴀʀᴢᴏᴜǫ" />
-</p>
+<p align="center"><img src="./hero-3d.svg" alt="marzouq" /></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=A7F3D0&center=true&vCenter=true&width=560&lines=backend+lead+%40+DineNorder;building+sth+pioneering;explore+%C2%B7+discover+%C2%B7+think" alt="slogan" />
@@ -49,6 +47,8 @@ before [DineNorder](https://dinenorder.qa) i was around auctions, carbon trading
   <img src="https://skillicons.dev/icons?i=kubernetes,terraform" alt="kubernetes, terraform" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
 </p>
+
+<p align="center"><img src="./divider.svg" alt="" /></p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=xmarzouq&hide_border=true&background=121212&ring=A7F3D0&fire=34D399&currStreakNum=A7F3D0&sideNums=D6D3D1&currStreakLabel=A7F3D0&sideLabels=D6D3D1&dates=6E7B8B" alt="total contributions" />
