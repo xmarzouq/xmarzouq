@@ -61,7 +61,5 @@ before [DineNorder](https://dinenorder.qa) i was around auctions, carbon trading
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=A7F3D0&center=true&vCenter=true&width=560&lines=checkout+the+pinned+ones+%E2%86%93" alt="checkout the pinned ones" />
-</p>p>
-
-
+</p>
 
