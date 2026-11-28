@@ -3,23 +3,23 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=A7F3D0&center=true&vCenter=true&width=560&lines=backend+lead+%40+dinenorder;building+sth+pioneering;python+is+home" alt="slogan" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=A7F3D0&center=true&vCenter=true&width=560&lines=backend+lead+%40+DineNorder;building+sth+pioneering" alt="slogan" />
 </p>
 
 <p align="center">
+  <a href="https://dinenorder.qa"><img src="https://img.shields.io/badge/Team%20Lead%20%40%20DineNorder-065F46?style=flat-square&logoColor=white" alt="Team Lead @ DineNorder" /></a>
   <img src="https://img.shields.io/badge/Cairo%2C%20Egypt-1F2937?style=flat-square&logoColor=A7F3D0" alt="Cairo, Egypt" />
-  <img src="https://img.shields.io/badge/Team%20Lead%20%40%20DineNorder-065F46?style=flat-square&logoColor=white" alt="Team Lead @ DineNorder" />
 </p>
 
 hey, you found me 👋
 
-i'm marzouq — backend lead at dinenorder, cairo.
+i'm marzouq — backend lead at [DineNorder](https://dinenorder.qa).
 
 i like taking messy ideas and turning them into systems that hold up when real people use them. apis, data, payments, all the boring bits that have to work every time.
 
-before dinenorder i was around auctions, carbon trading, shops going online, and keeping files safe and private.
+before [DineNorder](https://dinenorder.qa) i was around auctions, carbon trading, shops going online, and keeping files safe and private.
 
-repos below 👇
+checkout the pinned ones
 
 ### things i use
 
