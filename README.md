@@ -1,4 +1,4 @@
-<p align="center"><img src="./hero-3d.svg" alt="marzouq" /></p>
+<p align="center"><img src="./name.svg" alt="marzouq" /></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=A7F3D0&center=true&vCenter=true&width=560&lines=backend+lead+%40+DineNorder;building+sth+pioneering;explore+%C2%B7+discover+%C2%B7+think" alt="slogan" />
@@ -55,10 +55,7 @@ before [DineNorder](https://dinenorder.qa) i was around auctions, carbon trading
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/xmarzouq/xmarzouq/output/github-contribution-grid-snake.svg" alt="snake" />
-</p>
-<p align="center">
-  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3d contributions" />
+  <img src="./snake.svg" alt="snake" />
 </p>
 
 <p align="center">
