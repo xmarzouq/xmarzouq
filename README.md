@@ -19,7 +19,6 @@ i like taking messy ideas and turning them into systems that hold up when real p
 
 before [DineNorder](https://dinenorder.qa) i was around auctions, carbon trading, shops going online, and keeping files safe and private.
 
-checkout the pinned ones
 
 ### things i use
 
@@ -59,3 +58,10 @@ checkout the pinned ones
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:121212,100:065F46&height=90&section=footer" alt="" />
 </p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=A7F3D0&center=true&vCenter=true&width=560&lines=checkout+the+pinned+ones+%E2%86%93" alt="checkout the pinned ones" />
+</p>p>
+
+
+
