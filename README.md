@@ -51,7 +51,7 @@ before [DineNorder](https://dinenorder.qa) i was around auctions, carbon trading
 <p align="center"><img src="./divider.svg" alt="" /></p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=xmarzouq&hide_border=true&background=121212&ring=A7F3D0&fire=34D399&currStreakNum=A7F3D0&sideNums=D6D3D1&currStreakLabel=A7F3D0&sideLabels=D6D3D1&dates=6E7B8B" alt="total contributions" />
+<img src="./profile/streak.svg" alt="total contributions" />
 </p>
 
 <p align="center">
