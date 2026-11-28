@@ -19,7 +19,7 @@ i like taking messy ideas and turning them into systems that hold up when real p
 
 before [DineNorder](https://dinenorder.qa) i was around auctions, carbon trading, shops going online, and keeping files safe and private.
 
-checkout the pinned ones
+my best work is pinned below
 
 ### things i use
 
