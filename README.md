@@ -48,7 +48,9 @@ before [DineNorder](https://dinenorder.qa) i was around auctions, carbon trading
 
 ---
 
-<p align="center"><b>1,844</b> total contributions · <b>1,063</b> in the last year · longest streak <b>12 days</b> · current streak <b>1 day</b></p>
+| total contributions | in the last year | longest streak | current streak |
+| :---: | :---: | :---: | :---: |
+| **1,844** | **1,063** | **12 days** | **1 day** |
 
 <p align="center"><img src="./profile-3d-contrib/profile-green-animate.svg" alt="3d contributions" /></p>
 
