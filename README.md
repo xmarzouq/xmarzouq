@@ -48,9 +48,7 @@ before [DineNorder](https://dinenorder.qa) i was around auctions, carbon trading
 
 ---
 
-| total contributions | in the last year | longest streak | current streak |
-| :---: | :---: | :---: | :---: |
-| **1,844** | **1,063** | **12 days** | **1 day** |
+<p align="center"><img src="./stats.svg" alt="contributions" /></p>
 
 <p align="center"><img src="./profile-3d-contrib/profile-green-animate.svg" alt="3d contributions" /></p>
 
@@ -60,4 +58,6 @@ before [DineNorder](https://dinenorder.qa) i was around auctions, carbon trading
   <a href="mailto:moh.ali@dinenorder.qa"><img src="https://img.shields.io/badge/personal-moh.ali%40dinenorder.qa-1F2937?style=flat-square&logo=gmail&logoColor=A7F3D0" alt="Personal" /></a>
 </p>
 
-<p align="center">checkout the pinned ones ↓</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=A7F3D0&center=true&vCenter=true&width=560&lines=checkout+the+pinned+ones+%E2%86%93" alt="checkout the pinned ones" />
+</p>
