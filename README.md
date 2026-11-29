@@ -1,4 +1,4 @@
-<h1 align="center">Mᴀʀᴢᴏᴜǫ</h1>
+<p align="center"><img src="./name.svg" alt="marzouq" /></p>
 
 <p align="center">backend lead @ DineNorder</p>
 <p align="center">building sth pioneering</p>
@@ -16,6 +16,7 @@ i'm marzouq — backend lead at [DineNorder](https://dinenorder.qa).
 i like taking messy ideas and turning them into systems that hold up when real people use them. apis, data, payments, all the boring bits that have to work every time.
 
 before [DineNorder](https://dinenorder.qa) i was around auctions, carbon trading, shops going online, and keeping files safe and private.
+
 
 ### things i use
 
@@ -54,9 +55,9 @@ before [DineNorder](https://dinenorder.qa) i was around auctions, carbon trading
 <p align="center"><img src="./profile-3d-contrib/profile-green-animate.svg" alt="3d contributions" /></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mar-zouq/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://t.me/marqvx"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="mailto:marzouq@outlook.com"><img src="https://img.shields.io/badge/Email-1F2937?style=flat-square&logo=gmail&logoColor=A7F3D0" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/Xmarzouq"><img src="https://img.shields.io/badge/LinkedIn-065F46?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:tech@dinenorder.qa"><img src="https://img.shields.io/badge/business-tech%40dinenorder.qa-065F46?style=flat-square&logo=gmail&logoColor=white" alt="Business" /></a>
+  <a href="mailto:moh.ali@dinenorder.qa"><img src="https://img.shields.io/badge/personal-moh.ali%40dinenorder.qa-1F2937?style=flat-square&logo=gmail&logoColor=A7F3D0" alt="Personal" /></a>
 </p>
 
 <p align="center">checkout the pinned ones ↓</p>
