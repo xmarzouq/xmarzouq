@@ -57,6 +57,7 @@ before [DineNorder](https://dinenorder.qa) i was around auctions, carbon trading
 <p align="center">
   <img src="./snake.svg" alt="snake" />
 </p>
+<p align="center"><img src="./profile-3d-contrib/profile-green-animate.svg" alt="3d contributions" /></p>p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/Xmarzouq"><img src="https://img.shields.io/badge/LinkedIn-065F46?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
