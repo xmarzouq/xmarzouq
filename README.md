@@ -1,8 +1,6 @@
 <p align="center"><img src="./name.svg" alt="marzouq" /></p>
 
-<p align="center">backend lead @ DineNorder</p>
-<p align="center">building sth pioneering</p>
-<p align="center">explore · discover · think</p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=A7F3D0&center=true&vCenter=true&width=560&lines=backend+lead+%40+DineNorder;building+sth+pioneering;explore+%C2%B7+discover+%C2%B7+think" alt="slogan" /></p>
 
 <p align="center">
   <a href="https://dinenorder.qa"><img src="https://img.shields.io/badge/Team%20Lead%20%40%20DineNorder-065F46?style=flat-square&logoColor=white" alt="Team Lead @ DineNorder" /></a>
