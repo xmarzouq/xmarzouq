@@ -77,6 +77,7 @@ before [DineNorder](https://dinenorder.qa) i was around auctions, carbon trading
 ---
 
 <p align="center"><img src="./stats.svg" alt="contributions" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/xmarzouq/xmarzouq/output/github-contribution-grid-snake.svg" alt="snake" /></p>
 
 <p align="center"><img src="./profile-3d-contrib/profile-green-animate.svg" alt="3d contributions" /></p>
 
