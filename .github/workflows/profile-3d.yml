@@ -1,3 +1,12 @@
+# .github/workflows/profile-3d.yml — put this file in the xmarzouq/xmarzouq repo
+# What it does: once a day it turns your contribution calendar into an
+# ANIMATED isometric 3D skyline SVG and commits it to the repo, so the
+# README can show a moving 3D graph. No external account to connect.
+# It runs inside your repo with GitHub's built-in GITHUB_TOKEN.
+# NOTE: the action only WRITES the SVGs into profile-3d-contrib/ — it does
+# not commit them. The Commit & Push step below is what makes the image
+# appear in the repo (and in the README). Without it the workflow runs
+# green and the file is thrown away.
 name: GitHub-Profile-3D-Contrib
 
 on:
@@ -18,3 +27,11 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -- profile-3d-contrib
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Generated 3D Profile Calendar"
+          git push
